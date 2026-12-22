@@ -4,26 +4,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Birthday ❤️</title>
+<title>Happy Birthday Dona ❤️</title>
 
 <style>
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
   margin: 0;
-  font-family: Georgia, serif;
-  background: linear-gradient(135deg, #ffe0ec, #f5c6dc, #e8d5f5);
-  color: #713d59;
-  text-align: center;
   min-height: 100vh;
+  font-family: Georgia, serif;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(135deg,#30152f,#71365e,#bd7398);
+  overflow-x: hidden;
 }
 
 .container {
-  padding: 60px 20px;
   max-width: 650px;
   margin: auto;
+  padding: 55px 20px;
 }
 
 .heart {
@@ -32,50 +31,60 @@ body {
 }
 
 h1 {
-  font-size: 38px;
-  color: #bd477c;
+  font-size: 42px;
+  color: #ffd3e7;
 }
 
+h2 { color: #ffe0ef; }
+
 p {
-  font-size: 18px;
-  line-height: 1.8;
+  font-size: 17px;
+  line-height: 1.9;
 }
 
 .card {
-  background: rgba(255,255,255,0.75);
-  padding: 28px;
-  border-radius: 22px;
+  background: #ffffff18;
+  border: 1px solid #ffffff55;
+  border-radius: 25px;
+  padding: 28px 22px;
   margin-top: 30px;
-  box-shadow: 0 8px 25px #b76b8a33;
+  backdrop-filter: blur(8px);
 }
 
 button {
-  background: #d85d91;
-  color: white;
+  background: #ffb6d5;
+  color: #51233f;
   border: none;
   padding: 15px 25px;
   border-radius: 30px;
   font-size: 16px;
+  margin: 15px 5px;
   cursor: pointer;
-  margin-top: 20px;
 }
 
-button:hover {
-  background: #b83c73;
-}
-
-#surprise {
+#letter, #cake {
   display: none;
   margin-top: 25px;
+}
+
+#cake { font-size: 65px; }
+
+.heart-float {
+  position: fixed;
+  bottom: -30px;
+  animation: float 7s linear infinite;
+  pointer-events: none;
 }
 
 @keyframes beat {
   50% { transform: scale(1.2); }
 }
 
-footer {
-  margin-top: 45px;
-  font-size: 14px;
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
 }
 </style>
 </head>
@@ -84,61 +93,111 @@ footer {
 
 <div class="container">
 
-  <div class="heart">❤️</div>
+<div class="heart">❤️</div>
 
-  <h1>Happy Birthday!</h1>
+<h1>Happy Birthday Dona!</h1>
 
-  <h2>To My Special Person 🌸</h2>
+<h2>A Special Day for a Special Person 🌸</h2>
 
-  <p>
-    Today is your special day,
-    and I have a little surprise for you.
-  </p>
+<p>
+Today is not just another day.
+Today is a celebration of you!
+</p>
 
-  <div class="card">
+<div class="card">
 
-    <h2>Dear Beautiful Soul 💗</h2>
+<h2>Dear Dona, 💗</h2>
 
-    <p>
-      I hope your birthday is filled with happiness,
-      laughter and beautiful memories.
-      May all your dreams come true.
-    </p>
+<p>
+I just want to remind you how special you are.
+I'm grateful for the moments, conversations
+and little memories we share.
+</p>
 
-    <p>
-      You deserve all the beautiful things
-      life has to offer.
-    </p>
+<p>
+On your special day, I wish you endless
+happiness, good health, success and
+beautiful moments.
+</p>
 
-    <h3>Stay Happy Always! ❤️</h3>
+<p>
+May every new chapter of your life
+bring you closer to your dreams.
+Never stop smiling, never stop shining
+and always believe in yourself.
+</p>
 
-    <button onclick="showSurprise()">
-      Open Your Surprise 🎁
-    </button>
+<p>
+You deserve all the beautiful things
+this world has to offer.
+</p>
 
-    <div id="surprise">
-      <div style="font-size:60px;">🎂</div>
-      <h2>Surprise! ❤️</h2>
-      <p>
-        One more year of beautiful memories.
-        Keep smiling and never stop shining.
-      </p>
-      <h2>With Love ❤️</h2>
-    </div>
+<h2>Happy Birthday Once Again! ❤️</h2>
 
-  </div>
+<button onclick="openLetter()">
+Open Your Special Letter 💌
+</button>
 
-  <footer>
-    Made with ❤️ just for you.
-  </footer>
+<div id="letter">
+
+<h2>A Little Surprise for You</h2>
+
+<p>
+No matter how ordinary a day may seem,
+some people make it memorable just by
+being part of it.
+</p>
+
+<p>
+I hope this year becomes one of your
+happiest chapters.
+Keep being wonderful, Dona.
+</p>
+
+<h2>With Love ❤️</h2>
+
+<button onclick="showCake()">
+One More Surprise 🎁
+</button>
+
+<div id="cake">
+🎂
+<p>Make a wish, Dona! ✨</p>
+<p>Happy Birthday! ❤️</p>
+</div>
+
+</div>
+</div>
+
+<footer>
+<p>Made with love, just for you. 🌷</p>
+</footer>
 
 </div>
 
 <script>
-function showSurprise() {
-  document.getElementById("surprise").style.display = "block";
+function openLetter() {
+  document.getElementById("letter").style.display = "block";
 }
+
+function showCake() {
+  document.getElementById("cake").style.display = "block";
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart-float";
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = "20px";
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 7000);
+}
+
+setInterval(createHeart, 900);
 </script>
 
 </body>
 </html>
+ 
