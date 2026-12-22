@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: linear-gradient(135deg, #ffe0ec, #f5c6dc, #e8d5f5);
+  color: #713d59;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.container {
+  padding: 60px 20px;
+  max-width: 650px;
+  margin: auto;
+}
+
+.heart {
+  font-size: 55px;
+  animation: beat 1s infinite;
+}
+
+h1 {
+  font-size: 38px;
+  color: #bd477c;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.card {
+  background: rgba(255,255,255,0.75);
+  padding: 28px;
+  border-radius: 22px;
+  margin-top: 30px;
+  box-shadow: 0 8px 25px #b76b8a33;
+}
+
+button {
+  background: #d85d91;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+button:hover {
+  background: #b83c73;
+}
+
+#surprise {
+  display: none;
+  margin-top: 25px;
+}
+
+@keyframes beat {
+  50% { transform: scale(1.2); }
+}
+
+footer {
+  margin-top: 45px;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="heart">❤️</div>
+
+  <h1>Happy Birthday!</h1>
+
+  <h2>To My Special Person 🌸</h2>
+
+  <p>
+    Today is your special day,
+    and I have a little surprise for you.
+  </p>
+
+  <div class="card">
+
+    <h2>Dear Beautiful Soul 💗</h2>
+
+    <p>
+      I hope your birthday is filled with happiness,
+      laughter and beautiful memories.
+      May all your dreams come true.
+    </p>
+
+    <p>
+      You deserve all the beautiful things
+      life has to offer.
+    </p>
+
+    <h3>Stay Happy Always! ❤️</h3>
+
+    <button onclick="showSurprise()">
+      Open Your Surprise 🎁
+    </button>
+
+    <div id="surprise">
+      <div style="font-size:60px;">🎂</div>
+      <h2>Surprise! ❤️</h2>
+      <p>
+        One more year of beautiful memories.
+        Keep smiling and never stop shining.
+      </p>
+      <h2>With Love ❤️</h2>
+    </div>
+
+  </div>
+
+  <footer>
+    Made with ❤️ just for you.
+  </footer>
+
+</div>
+
+<script>
+function showSurprise() {
+  document.getElementById("surprise").style.display = "block";
+}
+</script>
+
+</body>
+</html>
